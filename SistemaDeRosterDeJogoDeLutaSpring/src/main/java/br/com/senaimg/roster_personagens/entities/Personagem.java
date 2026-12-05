@@ -1,4 +1,4 @@
-package sistema.entities;
+package br.com.senaimg.roster_personagens.entities;
 
 public abstract class Personagem {
     protected String nome;

@@ -1,4 +1,4 @@
-package sistema.entities;
+package br.com.senaimg.roster_personagens.entities;
 
 public class LutadorCorpoACorpo extends Personagem {
     private final String arteMarcial;
